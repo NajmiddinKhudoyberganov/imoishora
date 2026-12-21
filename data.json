@@ -1,0 +1,463 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$FFxdLxEHlZWdyeT0h5xWHH$l+rrV2wJzk6ZdaIhD8pVEW3qrZxcNbpVU0iYa5vrkzA=",
+    "last_login": "2026-10-22T06:46:33.979Z",
+    "is_superuser": true,
+    "username": "Najmiddin58",
+    "first_name": "",
+    "last_name": "",
+    "email": "khudoyberganovnajmiddin919@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-10-22T06:45:46.779Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$9VrBUp8LreQO47O6nEovHd$a+yVdA7IPaP9B4TMB+0h5yFcJW8O6OxBH3N+YlWRkLU=",
+    "last_login": "2026-10-27T06:08:18.290Z",
+    "is_superuser": false,
+    "username": "Najmiddin19",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T06:08:17.874Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "words.category",
+  "pk": 1,
+  "fields": {
+    "name": "Oila",
+    "description": ""
+  }
+},
+{
+  "model": "words.category",
+  "pk": 2,
+  "fields": {
+    "name": "Vaqt",
+    "description": ""
+  }
+},
+{
+  "model": "words.category",
+  "pk": 3,
+  "fields": {
+    "name": "Olmoshlar",
+    "description": ""
+  }
+},
+{
+  "model": "words.category",
+  "pk": 4,
+  "fields": {
+    "name": "Muloqot",
+    "description": ""
+  }
+},
+{
+  "model": "words.category",
+  "pk": 5,
+  "fields": {
+    "name": "Shaxsiy",
+    "description": ""
+  }
+},
+{
+  "model": "words.category",
+  "pk": 6,
+  "fields": {
+    "name": "Boshqa",
+    "description": ""
+  }
+},
+{
+  "model": "words.word",
+  "pk": 1,
+  "fields": {
+    "category": 1,
+    "word_text": "Aka",
+    "sign_video": "words/videos/aka.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 2,
+  "fields": {
+    "category": 4,
+    "word_text": "Assalomu-alaykum",
+    "sign_video": "words/videos/assalomu-alaykum.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 3,
+  "fields": {
+    "category": 3,
+    "word_text": "Biz",
+    "sign_video": "words/videos/Biz.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 4,
+  "fields": {
+    "category": 1,
+    "word_text": "Bobo",
+    "sign_video": "words/videos/bobo.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 6,
+  "fields": {
+    "category": 2,
+    "word_text": "Bugun",
+    "sign_video": "words/videos/bugun.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 7,
+  "fields": {
+    "category": 1,
+    "word_text": "Buvi",
+    "sign_video": "words/videos/buvi.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 8,
+  "fields": {
+    "category": 2,
+    "word_text": "Daqiqa",
+    "sign_video": "words/videos/daqiqa.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 9,
+  "fields": {
+    "category": 5,
+    "word_text": "Familiya",
+    "sign_video": "words/videos/Familiya.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 10,
+  "fields": {
+    "category": 4,
+    "word_text": "Iltimos",
+    "sign_video": "words/videos/Iltimos.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 11,
+  "fields": {
+    "category": 5,
+    "word_text": "Ism",
+    "sign_video": "words/videos/ism.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 12,
+  "fields": {
+    "category": 2,
+    "word_text": "Kecha",
+    "sign_video": "words/videos/kecha.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 13,
+  "fields": {
+    "category": 4,
+    "word_text": "Kechirasiz",
+    "sign_video": "words/videos/Kechirasiz.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 14,
+  "fields": {
+    "category": 5,
+    "word_text": "Laqab",
+    "sign_video": "words/videos/Laqab.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 15,
+  "fields": {
+    "category": 3,
+    "word_text": "Men",
+    "sign_video": "words/videos/men.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 16,
+  "fields": {
+    "category": 1,
+    "word_text": "Oila",
+    "sign_video": "words/videos/oila.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 17,
+  "fields": {
+    "category": 1,
+    "word_text": "Ona",
+    "sign_video": "words/videos/ona.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 18,
+  "fields": {
+    "category": 1,
+    "word_text": "Opa",
+    "sign_video": "words/videos/opa.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 19,
+  "fields": {
+    "category": 1,
+    "word_text": "Ota",
+    "sign_video": "words/videos/ota.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 20,
+  "fields": {
+    "category": 4,
+    "word_text": "Rahmat",
+    "sign_video": "words/videos/Rahmat.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 21,
+  "fields": {
+    "category": 3,
+    "word_text": "Sen",
+    "sign_video": "words/videos/sen.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 22,
+  "fields": {
+    "category": 2,
+    "word_text": "Tun",
+    "sign_video": "words/videos/Tun.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 23,
+  "fields": {
+    "category": 3,
+    "word_text": "U",
+    "sign_video": "words/videos/u.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 24,
+  "fields": {
+    "category": 3,
+    "word_text": "Ular",
+    "sign_video": "words/videos/Ular.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 25,
+  "fields": {
+    "category": 2,
+    "word_text": "Vaqt",
+    "sign_video": "words/videos/Vaqt.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.word",
+  "pk": 26,
+  "fields": {
+    "category": 2,
+    "word_text": "Yil",
+    "sign_video": "words/videos/Yil.mp4",
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.progress",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "Najmiddin58"
+    ],
+    "word": 1,
+    "viewed": true,
+    "completed": true,
+    "updated_at": "2026-10-22T07:07:14.110Z"
+  }
+},
+{
+  "model": "words.progress",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "Najmiddin58"
+    ],
+    "word": 22,
+    "viewed": true,
+    "completed": true,
+    "updated_at": "2026-10-22T07:22:16.511Z"
+  }
+},
+{
+  "model": "words.progress",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "Najmiddin58"
+    ],
+    "word": 4,
+    "viewed": true,
+    "completed": true,
+    "updated_at": "2026-10-23T07:08:47.623Z"
+  }
+},
+{
+  "model": "words.trainingvideo",
+  "pk": 1,
+  "fields": {
+    "word": 1,
+    "video": "training/videos/Aka.webm",
+    "recorded_by": null,
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.trainingvideo",
+  "pk": 2,
+  "fields": {
+    "word": 4,
+    "video": "training/videos/Bobo.webm",
+    "recorded_by": null,
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.trainingvideo",
+  "pk": 3,
+  "fields": {
+    "word": 7,
+    "video": "training/videos/Buvi.webm",
+    "recorded_by": null,
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.trainingvideo",
+  "pk": 4,
+  "fields": {
+    "word": 16,
+    "video": "training/videos/Oila.webm",
+    "recorded_by": null,
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.trainingvideo",
+  "pk": 5,
+  "fields": {
+    "word": 17,
+    "video": "training/videos/Ona.webm",
+    "recorded_by": null,
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.trainingvideo",
+  "pk": 6,
+  "fields": {
+    "word": 18,
+    "video": "training/videos/Opa.webm",
+    "recorded_by": null,
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.trainingvideo",
+  "pk": 7,
+  "fields": {
+    "word": 18,
+    "video": "training/videos/Opa_cfd4F9W.webm",
+    "recorded_by": null,
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.trainingvideo",
+  "pk": 8,
+  "fields": {
+    "word": 18,
+    "video": "training/videos/Opa_vQBNAUD.webm",
+    "recorded_by": null,
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+},
+{
+  "model": "words.trainingvideo",
+  "pk": 9,
+  "fields": {
+    "word": 19,
+    "video": "training/videos/Ota.webm",
+    "recorded_by": null,
+    "created_at": "2026-10-22T07:05:44.276Z"
+  }
+}
+]

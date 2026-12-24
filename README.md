@@ -2,7 +2,6 @@
 
 Imo-ishora tili so‘zlarini video orqali o‘rgatuvchi Django veb-sayti.
 
-**Demo:** https://imoishora.pythonanywhere.com
 
 ## Imkoniyatlar
 

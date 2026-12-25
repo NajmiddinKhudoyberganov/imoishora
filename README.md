@@ -6,8 +6,8 @@
 First get the repo on your machine:
 
 ```
-$ git clone https://github.com/NajmiddinKhudoyberganov/imo_ishora_project.git
-$ cd imo_ishora_project
+$ git clone https://github.com/NajmiddinKhudoyberganov/imoishora.git
+$ cd imoishora
 ```
 
 Then install requirements:
@@ -32,7 +32,7 @@ $ python manage.py createsuperuser
 Finally, run the server 🎉
 
 ```
-$ python manage.py runserver
+$ python or python3 manage.py runserver
 ```
 
 The site opens at http://127.0.0.1:8000. Admin panel: `/admin/`
